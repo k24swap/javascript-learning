@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Of Content</title>
+<style>
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+table {
+    background-color: transparent;
+}
+.table {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+.table-bordered {
+    border: 1px solid #ddd;
+}
+td, th {
+    padding: 0;
+}
+th {
+    text-align: left;
+}
+.table>tbody>tr>td, .table>tbody>tr>th, .table>tfoot>tr>td, .table>tfoot>tr>th, .table>thead>tr>td, .table>thead>tr>th {
+    padding: 8px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 1px solid #ddd;
+}
+.table>thead>tr>th {
+    vertical-align: bottom;
+    border-bottom: 2px solid #ddd;
+}
+.table-bordered>tbody>tr>td, .table-bordered>tbody>tr>th, .table-bordered>tfoot>tr>td, .table-bordered>tfoot>tr>th, .table-bordered>thead>tr>td, .table-bordered>thead>tr>th {
+    border: 1px solid #ddd;
+}
+.table-bordered>thead>tr>td, .table-bordered>thead>tr>th {
+    border-bottom-width: 2px;
+}
+.table>caption+thead>tr:first-child>td, .table>caption+thead>tr:first-child>th, .table>colgroup+thead>tr:first-child>td, .table>colgroup+thead>tr:first-child>th, .table>thead:first-child>tr:first-child>td, .table>thead:first-child>tr:first-child>th {
+    border-top: 0;
+}
+.table>tbody>tr>td, .table>tbody>tr>th, .table>tfoot>tr>td, .table>tfoot>tr>th, .table>thead>tr>td, .table>thead>tr>th {
+    padding: 8px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 1px solid #ddd;
+}
+.table-bordered>tbody>tr>td, .table-bordered>tbody>tr>th, .table-bordered>tfoot>tr>td, .table-bordered>tfoot>tr>th, .table-bordered>thead>tr>td, .table-bordered>thead>tr>th {
+    border: 1px solid #ddd;
+}
+.table-main-panel {
+    min-height: .01%;
+    overflow-x: auto;
+}
+.table-main-panel table {
+    
+}
+
+.table-main-panel {
+    max-height: calc( 100dvh - 9rem );
+    overflow-y: auto;
+}
+.table-main-panel table thead tr th {
+    position: sticky;
+    top: 0;
+    background-color: #000000;
+    color: #fff;
+    z-index: 1;
+    padding: 10px;
+    text-align: left;
+}
+#table_main_panel_tbody tr:nth-of-type(n+92) {
+    /* background: aliceblue; */
+    background: #69b9ff;
+}
+#table_main_panel_tbody tr:nth-of-type(n+130) {
+    /* background: #eaffed; */
+    background: #b3ffbe;
+}
+
+body {
+  background-color: #c8c8c8;
+}
+
+/* Responsive css starts */
+
+@media screen and (max-width: 767px) {
+    .table-main-panel {
+        width: 100%;
+        margin-bottom: 15px;
+        overflow-y: hidden;
+        -ms-overflow-style: -ms-autohiding-scrollbar;
+        border: 1px solid #ddd;
+    }
+}
+
+</style>
+</head>
+<body>
+                       
+<h1>Java Script</h1>
+<h3>Table Of Content</h3>
+
+<div class="table-main-panel">
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>S.NO</th>
+        <th>File Content</th>
+      </tr>
+    </thead>
+    <tbody id="table_main_panel_tbody">
+
+      <!-- <tr>
+        <td>1</td>
+        <td>
+          <a href="assets/js/f1.js" title="Hello world program" target="_blank">
+            <span>
+              Hello world program
+            </span>
+          </a>
+        </td>
+      </tr> -->
+
+    </tbody>
+  </table>
+</div>
+
+  <script src="assets/js/custom.js"></script>
+  
+</body>
+</html> 

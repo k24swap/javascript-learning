@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Demo</title>
+
+  <script src="../assets/js/f126.js" defer></script>
+
+<style>
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: flex-start;
+  align-items:  center; 
+  flex-direction: column;
+}
+.main .body_btn {
+  /* margin-top: 30px; */
+  padding: 6px 12px;
+  cursor: pointer;
+}
+#clrShowDiv {
+  border: 1px solid #ddd;
+  background-color: #000;
+  color: #fff;
+  padding: 6px 12px;
+  min-width: 10rem;
+  border-radius: 6px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+  <div class="main">
+    <h1> Click on the below button to change the color of body randomly </h1>
+    <br>
+    <h3 id="clrShowDiv"> #ffffff </h3>
+    <br>
+    <button type="button" class="body_btn"> Click Me To Change Color </button>
+  </div>
+</body>
+</html>

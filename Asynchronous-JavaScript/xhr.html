@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajax - xhr</title>
+
+  <link rel="stylesheet" href="asyncStyle.css">
+
+  <!-- <script src="../assets/js/f140.js" defer></script> -->
+  <!-- <script src="../assets/js/f141.js" defer></script> -->
+  <!-- <script src="../assets/js/f142.js" defer></script> -->
+  <!-- <script src="../assets/js/f143.js" defer></script> -->
+  <script src="../assets/js/f144.js" defer></script>
+
+<style> 
+  body {
+    background-color: #000;
+    color: #fff;
+  }
+  #demo-JSON-data {
+    background: #2d2d2d;
+    padding: 30px 30px;
+    margin: 30px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    /* align-items: start;  */
+    /* align-items: end;  */
+    /* align-items: center; */
+    /* align-items: stretch; */
+    /* by default stretch */
+}
+.main-box {
+    position: relative;
+    background-color: #151515;
+    padding: 20px;
+    border-radius: 16px;
+    min-width: 150px;
+}
+.main-box .my-id {
+    position: absolute;
+    right: 0;
+    top: 1rem;
+    background-color: #413b3b;
+    padding: 8px 12px;
+    border-bottom-left-radius: 15px;
+    /* border-bottom-right-radius: 15px; */
+    border-top-left-radius: 15px;
+    /* border-top-right-radius: 16px; */
+}
+.main-box .inside-data {
+
+}
+.main-box .inside-data .title {
+    font-weight: bold;
+    color: #bfbfbf;
+    text-shadow: 1px 1px 1px #5b5b5b;
+    margin-bottom: 20px;
+    padding-right: 40px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: normal;
+    text-overflow: ellipsis;
+    /* -webkit-line-clamp: 2; */
+}
+.main-box .inside-data .body {
+    color: #888888;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: normal;
+    text-overflow: ellipsis;
+    /* -webkit-line-clamp: 2; */
+}
+
+@media only screen and (max-width: 991px) {
+  #demo-JSON-data {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+@media only screen and (max-width: 575px) {
+  #demo-JSON-data {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px 0px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+  <section class="section-todo container">
+    <h2>Asynchronous JavaScript</h2>
+    <br>
+    <h2> Ajax xhr </h2>
+  </section>
+
+  <section id="demo-JSON-data">
+
+  </section>
+
+  <!-- <section class="section-todo container" id="async-div">
+    <h1 class="heading1">Hello World</h1>
+    <h1 class="heading2">Hello World</h1>
+    <h1 class="heading3">Hello World</h1>
+    <h1 class="heading4">Hello World</h1>
+    <h1 class="heading5">Hello World</h1>
+    <h1 class="heading6">Hello World</h1>
+    <h1 class="heading7">Hello World</h1>
+    <h1 class="heading8">Hello World</h1>
+    <h1 class="heading9">Hello World</h1>
+    <h1 class="heading10">Hello World</h1>
+  </section> -->
+
+</body>
+</html>

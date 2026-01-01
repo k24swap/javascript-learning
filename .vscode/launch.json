@@ -1,0 +1,20 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+
+    {
+      "type": "pwa-msedge",
+      "request": "launch",
+      "name": "Open index.html",
+      // "file": "G:\\Other computers\\My Laptop\\Fun\\Javascript Learning\\index.html"
+      // "url": "file:///G:/Other%20computers/My%20Laptop/Fun/Javascript%20Learning/index.html"
+
+      // "file": "G:\\Other computers\\My Laptop\\Fun\\Javascript Learning\\index.html",
+      // "trace": true,
+      "url": "C:\\my all\\Fun\\Javascript Learning\\index.html"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM-Tutorial</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- <script src="../assets/js/f103.js" defer></script> -->
+  <!-- <script src="../assets/js/f104.js" defer></script> -->
+  <!-- <script src="../assets/js/f105.js" defer></script> -->
+  <!-- <script src="../assets/js/f106.js" defer></script> -->
+  <!-- <script src="../assets/js/f107.js" defer></script> -->
+  <!-- <script src="../assets/js/f108.js" defer></script> -->
+  <!-- <script src="../assets/js/f109.js" defer></script> -->
+  <!-- <script src="../assets/js/f110.js" defer></script> -->
+  <!-- <script src="../assets/js/f112.js" defer></script> -->
+  <!-- <script src="../assets/js/f113.js" defer></script> -->
+  <!-- <script src="../assets/js/f114.js" defer></script> -->
+  <!-- <script src="../assets/js/f115.js" defer></script> -->
+  <!-- <script src="../assets/js/f116.js" defer></script> -->
+  <!-- <script src="../assets/js/f117.js" defer></script> -->
+  <!-- <script src="../assets/js/f118.js" defer></script> -->
+  <!-- <script src="../assets/js/f119.js" defer></script> -->
+  <!-- <script src="../assets/js/f120.js" defer></script> -->
+  <!-- <script src="../assets/js/f121.js" defer></script> -->
+  <!-- <script src="../assets/js/f122.js" defer></script> -->
+  <!-- <script src="../assets/js/f123.js" defer></script> -->
+  <!-- <script src="../assets/js/f124.js" defer></script> -->
+  <!-- <script src="../assets/js/f125.js" defer></script> -->
+  <!-- <script src="../assets/js/f126.js" defer></script> -->
+  <!-- <script src="../assets/js/f127.js" defer></script> -->
+  <script src="../assets/js/f129.js" defer></script>
+
+<style>
+
+</style>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <h1 class="logo">Website</h1>
+      <ul class="nav-items">
+        <li class="nav-item"><a href="#home">Home</a></li>
+        <li class="nav-item"><a href="">Todo</a></li>
+        <li class="nav-item"><a href="">Sign Up</a></li>
+      </ul>
+    </nav>
+    <div class="headline">
+      <h2 id="main-heading">
+        Manage your tasks <span style="display: none">Hello</span>
+      </h2>
+      <button class="btn btn-headline"><span>Learn More</span></button>
+      <!-- <button class="btn btn-headline" onclick="console.log('You clicked me!')">Learn More</button> -->
+      <div class="my-buttons" style="padding-top: 20px;">
+        <button id="one" class="my-buttnss" style="padding: 6px 12px; cursor: pointer;"> My Button one </button>
+        <button id="two" class="my-buttnss" style="padding: 6px 12px; cursor: pointer;"> My Button two </button>
+        <button id="three" class="my-buttnss" style="padding: 6px 12px; cursor: pointer;"> My Button three </button>
+      </div> 
+    </div>
+    
+  </header>
+
+  <section class="section-todo container">
+    <h2>Your plan for today ?</h2>
+    <!-- todo form  -->
+    <form class="form-todo">
+      <input type="text" name="" id="event_input_btn" placeholder="Add Todo" />
+      <!-- <input type="button" onclick="addTableRow();" value="Add Todo" class="btn" id="my_todo_add_table_btn" /> -->
+      <!-- <input type="button" value="Add Todo" class="btn" id="my_todo_add_table_btn" /> -->
+      <input type="submit" value="Add Todo" class="btn" id="my_todo_add_table_btn" />
+    </form>
+
+    <ul class="todo-list" id="todo-list-for-event-project">
+      <li> Todo Event Project </li>
+    </ul>
+
+    <table class="table my-todo-table-cls">
+      <thead>
+        <th> Name </th>
+        <th> Age </th>
+        <th> Action </th>
+      </thead>
+      <tbody id="my_todo_table">
+
+      </tbody>
+    </table>
+
+    <ul class="todo-list">
+      <li> Todo 1 </li>
+      <li> Todo 2 </li>
+      <li> Todo 3 </li>
+      <li> Todo 4 </li>
+      <li> Todo 5 </li>
+    </ul>
+
+
+
+    <!-- <ul class="todo-list">
+      <li>
+        <span class="text">Do this do that</span>
+        <div class="todo-buttons">
+          <button class="todo-btn done">Done</button>
+          <button class="todo-btn remove">Remove</button>
+        </div>
+      </li>
+    </ul> -->
+    
+  </section>
+
+  <section class="section-signup container">
+    <h2>Sign Up</h2>
+    <form class="signup-form">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" name="username" id="username" />
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" />
+      </div>
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" name="confirmPassword" id="confirmPassword" />
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="text" name="phone" id="phone" />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" />
+      </div>
+      <div class="form-group">
+        <label for="about">About Yourself</label>
+        <textarea name="about" id="about" cols="30" rows="10"></textarea>
+      </div>
+      <button type="submit" class="btn signup-btn">Submit</button>
+    </form>
+  </section>
+
+</body>
+</html>
