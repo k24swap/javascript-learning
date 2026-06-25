@@ -175,7 +175,7 @@ for( let key in contentArr ) {
   let myNumKey = parseInt(key);
 
   my_custmHTML += `<tr>
-                        <td>${myNumKey+1}</td>
+                        <td><span>${myNumKey+1}</span></td>
                         <td>
                           <a href="assets/js/f${myNumKey+1}.js" title="${contentArr[key].fileTitle}" target="_blank">
                             <span>${contentArr[key].fileContent}</span>

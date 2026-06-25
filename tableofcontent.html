@@ -7,6 +7,10 @@
   <title>Table Of Content</title>
 <style>
 
+h1, h3 {
+    color: #fff;
+}
+
 table {
     border-collapse: collapse;
     border-spacing: 0;
@@ -77,17 +81,57 @@ th {
     padding: 10px;
     text-align: left;
 }
+.table-main-panel>table>thead>tr>th:first-child {
+    text-align: center;
+}
+#table_main_panel_tbody tr:nth-of-type(n+1) {
+    background-color: #151515;
+    color: #fff;
+}
+#table_main_panel_tbody tr:nth-of-type(n+1)>td:first-child {
+    text-align: center;
+    background-color: #413b3b;
+    background-color: #151515;
+}
+#table_main_panel_tbody tr:nth-of-type(n+1) td a {
+    /* color: #13ff00; */
+    color: #a1a1a1;
+    /* color: #413b3b; */
+    font-weight: 600;
+}
+#table_main_panel_tbody tr:nth-of-type(n+1) td a:hover {
+    color: #fff;
+    text-decoration: none;
+}
+#table_main_panel_tbody tr:nth-of-type(n+1)>td:first-child>span {
+    color: #13ff00;
+}
 #table_main_panel_tbody tr:nth-of-type(n+92) {
     /* background: aliceblue; */
-    background: #69b9ff;
+    /* background: #69b9ff; */
+}
+#table_main_panel_tbody tr:nth-of-type(n+92) td a {
+    /* color: #13ff00; */
+    font-weight: 600;
+}
+#table_main_panel_tbody tr:nth-of-type(n+92)>td:first-child>span {
+    color: #00bbff;
 }
 #table_main_panel_tbody tr:nth-of-type(n+130) {
     /* background: #eaffed; */
-    background: #b3ffbe;
+    /* background: #b3ffbe; */
+}
+#table_main_panel_tbody tr:nth-of-type(n+130) td a {
+    /* color: #13ff00; */
+    font-weight: 600;
+}
+#table_main_panel_tbody tr:nth-of-type(n+130)>td:first-child>span {
+    color: #ffc800;
 }
 
 body {
-  background-color: #c8c8c8;
+  /* background-color: #c8c8c8; */
+  background-color: #2d2d2d;
 }
 
 /* Responsive css starts */

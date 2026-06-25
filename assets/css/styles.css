@@ -1,0 +1,36 @@
+body {
+    /* background-color: #c8c8c8; */
+    background: linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 75%)), url('../images/bg-city.png');
+    background-repeat: repeat-y;
+    background-size: cover;
+    background-position: center;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    width: 100%;
+    /* height: 100vh; */
+    height: 100%;
+    color: #fff;
+}
+#main-conatiner {
+    padding-inline: 30px;
+    padding-block: 30px;
+}
+#main-conatiner h1 {
+    margin-bottom: 60px;
+}
+#main-conatiner a {
+    text-decoration: none;
+}
+#main-conatiner a>h3 {
+    background-color: #551A88;
+    width: max-content;
+    color: #c4c4c4;
+    padding: 6px 12px;
+    border-radius: 6px;
+    corner-shape: bevel;
+}
+#main-conatiner a:hover>h3 {
+    background-color: #ffffff;
+    color: #551A88;
+}
